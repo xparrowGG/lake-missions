@@ -1,0 +1,27 @@
+LAKE MISSIONS - Boat & Aircraft (Unity prototype)
+
+OPEN THE PROJECT
+1. Unzip this file anywhere (keep the folder name short, e.g. D:\LakeGame).
+2. Open Unity Hub > Add > Add project from disk > pick the unzipped folder.
+   Made with Unity 6000.3.26f1 (Unity 6.3). Any Unity 6 version should work.
+3. First open takes a few minutes while Unity rebuilds its Library folder.
+4. In the Project window open Assets/Scenes and double-click a scene:
+     Scene_Combined  - menu: press 1 for Boat, 2 for Aircraft
+     Scene_Boat      - boat mission only
+     Scene_Aircraft  - aircraft mission only
+5. Press Play. Click inside the Game view so it gets the keyboard.
+
+MISSIONS
+Boat:     drive to the checkered finish line. Hit a boat, buoy, rock, log or shore = lose.
+Aircraft: take off from the runway and fly through the rings. The gold ring wins
+          (the other rings are optional). Hit terrain, water, a ring frame or a tree = lose.
+
+CONTROLS
+Boat:      W/S forward/back, A/D steer
+Aircraft:  W/S faster/slower, A/D turn, Space climb, Ctrl dive
+All:       R restart
+Combined:  Esc back to menu, 1 or 2 switch mission any time
+
+REBUILD / CHANGE THINGS
+Menu Lake Game > Build Everything regenerates the map, prefabs and scenes
+from Assets/Editor/LakeGameBuilder.cs.
